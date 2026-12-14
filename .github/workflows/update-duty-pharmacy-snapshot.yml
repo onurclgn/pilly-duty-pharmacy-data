@@ -2,12 +2,9 @@ name: Günlük nöbetçi eczane snapshot'ı
 
 on:
   schedule:
-    - cron: "15 9 * * *"
-      timezone: Europe/Istanbul
-    - cron: "30 9 * * *"
-      timezone: Europe/Istanbul
-    - cron: "0 10 * * *"
-      timezone: Europe/Istanbul
+    # UTC. Recheck across the entire service day, even if a morning job is delayed.
+    - cron: "7,23,43 6 * * *"
+    - cron: "17 7,9,12,15,18,21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,6 +16,8 @@ concurrency:
 
 jobs:
   ingest:
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 6
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -26,8 +25,15 @@ jobs:
           ref: main
       - name: Güncel main dalını al
         run: git pull --rebase origin main
+      - name: Doğrulama testleri
+        run: python3 -B -m unittest discover -s Scripts/Tests -p test_update_duty_pharmacy_snapshot.py
       - name: Resmî günlük veriyi doğrula ve yayınla
-        run: python3 Scripts/update-duty-pharmacy-snapshot.py
+        run: |
+          for attempt in 1 2 3; do
+            python3 -B Scripts/update-duty-pharmacy-snapshot.py && exit 0
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 12
+          done
       - name: Değişiklik varsa veri snapshot'ını kaydet
         run: |
           if git diff --quiet -- data; then
@@ -38,4 +44,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git commit -m "data: publish daily duty pharmacy snapshot"
+          git pull --rebase origin main
           git push origin HEAD:main
+      - name: Yayın adresindeki hizmet gününü kontrol et
+        run: |
+          for attempt in 1 2 3; do
+            if curl --fail --silent --show-error --max-time 20 \
+              "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/data/latest.json?check=$GITHUB_RUN_ID-$attempt" \
+              -o "$RUNNER_TEMP/live.json" && cmp -s data/latest.json "$RUNNER_TEMP/live.json"; then
+              python3 -c 'import json; s=json.load(open("data/latest.json")); print(s["serviceDate"],len(s["pharmacies"]),s["validUntil"])' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 15
+          done

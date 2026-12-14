@@ -72,6 +72,13 @@ class DutyPharmacySnapshotUpdaterTests(unittest.TestCase):
             self.assertFalse(MODULE.publish(output, archive, now, source))
             self.assertTrue((archive / "2026-09-27.json").exists())
 
+    def test_duplicates_cannot_inflate_coverage_or_reuse_an_identifier(self):
+        now = dt.datetime(2026, 9, 27, 9, 15, tzinfo=ISTANBUL)
+        with self.assertRaises(MODULE.SnapshotError):
+            MODULE.normalize([item(), item(), item(Adi="Diğer", LokasyonX=None)], "2026-09-27", now)
+        with self.assertRaises(MODULE.SnapshotError):
+            MODULE.normalize([item(EczaneId=9), item(Adi="Diğer", EczaneId=9)], "2026-09-27", now)
+
     def test_before_handover_uses_previous_service_day(self):
         now = dt.datetime(2026, 9, 28, 2, 0, tzinfo=ISTANBUL)
         self.assertEqual(MODULE.service_day(now), "2026-09-27")

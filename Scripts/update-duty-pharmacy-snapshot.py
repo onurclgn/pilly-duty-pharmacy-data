@@ -74,7 +74,7 @@ def normalize(items: list[dict[str, Any]], expected_service_day: str, fetched_at
 
     pharmacies: list[dict[str, Any]] = []
     seen: set[str] = set()
-    coordinate_count = 0
+    seen_ids: set[str] = set()
     for item in dated_items:
         name = compact(item.get("Adi"))
         address = compact(item.get("Adres"))
@@ -88,12 +88,14 @@ def normalize(items: list[dict[str, Any]], expected_service_day: str, fetched_at
         coordinate = None
         if latitude is not None and longitude is not None:
             coordinate = {"latitude": latitude, "longitude": longitude}
-            coordinate_count += 1
 
         identifier = stable_id(item, name, address, district, coordinate)
         duplicate_key = f"{name.casefold()}|{address.casefold()}"
         if duplicate_key in seen:
             continue
+        if identifier in seen_ids:
+            raise SnapshotError("Farklı eczanelerde aynı kayıt kimliği kullanılmış.")
+        seen_ids.add(identifier)
         seen.add(duplicate_key)
 
         pharmacy: dict[str, Any] = {
@@ -116,6 +118,7 @@ def normalize(items: list[dict[str, Any]], expected_service_day: str, fetched_at
 
     if not pharmacies:
         raise SnapshotError("Kaynakta yayınlanabilir eczane kaydı bulunamadı.")
+    coordinate_count = sum("coordinate" in pharmacy for pharmacy in pharmacies)
     if coordinate_count / len(pharmacies) < 0.8:
         raise SnapshotError("Koordinat kapsamı beklenmedik ölçüde düşük.")
 
@@ -168,7 +171,12 @@ def fetch_items(input_path: Path | None) -> list[dict[str, Any]]:
 def publish(output: Path, archive_dir: Path, now: datetime, input_path: Path | None = None) -> bool:
     expected_day = service_day(now)
     existing = load_existing(output)
-    if existing and existing.get("serviceDate") == expected_day and existing.get("validationStatus") == "validated":
+    if (existing and existing.get("serviceDate") == expected_day
+            and existing.get("validationStatus") == "validated"
+            and existing.get("pharmacies")
+            and existing.get("validUntil") == (
+                datetime.combine(datetime.fromisoformat(expected_day).date(), time(9), ISTANBUL)
+                + timedelta(days=1)).isoformat(timespec="seconds")):
         print(f"{expected_day} snapshot zaten doğrulanmış; kaynak çağrısı yapılmadı.")
         return False
 
