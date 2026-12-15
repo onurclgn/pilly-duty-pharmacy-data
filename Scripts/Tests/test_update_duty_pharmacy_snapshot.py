@@ -83,6 +83,26 @@ class DutyPharmacySnapshotUpdaterTests(unittest.TestCase):
         now = dt.datetime(2026, 9, 28, 2, 0, tzinfo=ISTANBUL)
         self.assertEqual(MODULE.service_day(now), "2026-09-27")
 
+    def test_queued_run_changes_day_only_at_handover(self):
+        before = dt.datetime(2026, 9, 28, 5, 59, 59, tzinfo=dt.timezone.utc)
+        after = before + dt.timedelta(seconds=1)
+        previous = MODULE.normalize([item()], "2026-09-27", before)
+        self.assertTrue(MODULE.is_current(previous, MODULE.service_day(before)))
+        self.assertFalse(MODULE.is_current(previous, MODULE.service_day(after)))
+        self.assertEqual(MODULE.service_day(after), "2026-09-28")
+
+    def test_corrupt_snapshot_does_not_block_a_refresh(self):
+        now = dt.datetime(2026, 9, 27, 9, 15, tzinfo=ISTANBUL)
+        snapshot = MODULE.normalize([item()], "2026-09-27", now)
+        for field, value in [
+            ("validFrom", "2026-09-27T08:00:00+03:00"), ("fetchedAt", "2026-09-27T09:15:00"),
+            ("fetchedAt", "2026-09-26T12:00:00+03:00"), ("coverage", {}), ("pharmacies", [{}])
+        ]:
+            with self.subTest(field=field):
+                self.assertFalse(MODULE.is_current({**snapshot, field: value}, "2026-09-27"))
+        with self.assertRaises(MODULE.SnapshotError):
+            MODULE.normalize([item(LokasyonX="27.14", LokasyonY="38.42")], "2026-09-27", now)
+
     def test_positive_provider_id_is_stable(self):
         snapshot = MODULE.normalize(
             [item(EczaneId=42)],

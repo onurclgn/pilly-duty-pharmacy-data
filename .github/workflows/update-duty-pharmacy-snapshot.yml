@@ -2,7 +2,8 @@ name: Günlük nöbetçi eczane snapshot'ı
 
 on:
   schedule:
-    # UTC. Recheck across the entire service day, even if a morning job is delayed.
+    # UTC. Give queued runners a head start. Early runs still validate yesterday until 09:00 TRT.
+    - cron: "38,53 5 * * *"
     - cron: "7,23,43 6 * * *"
     - cron: "17 7,9,12,15,18,21 * * *"
   workflow_dispatch:
@@ -28,7 +29,10 @@ jobs:
       - name: Doğrulama testleri
         run: python3 -B -m unittest discover -s Scripts/Tests -p test_update_duty_pharmacy_snapshot.py
       - name: Resmî günlük veriyi doğrula ve yayınla
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
+          echo "UTC schedule ${SCHEDULE:-manual} / check $(date -u +%FT%TZ)" | tee -a "$GITHUB_STEP_SUMMARY"
           for attempt in 1 2 3; do
             python3 -B Scripts/update-duty-pharmacy-snapshot.py && exit 0
             if [ "$attempt" = 3 ]; then exit 1; fi
@@ -58,3 +62,13 @@ jobs:
             if [ "$attempt" = 3 ]; then exit 1; fi
             sleep 15
           done
+      - name: Uygulamanın sorgu parametresiz adresini ölç
+        run: |
+          url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/data/latest.json"
+          if curl --fail --silent --show-error --max-time 20 "$url" -o "$RUNNER_TEMP/app.json" &&
+            cmp -s data/latest.json "$RUNNER_TEMP/app.json"; then
+            echo "Uygulama adresi doğrulandı $(date -u +%FT%TZ)" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::Uygulama adresinde güncel dosya doğrulanamadı."
+            echo "Uygulama adresi doğrulanamadı $(date -u +%FT%TZ)" >> "$GITHUB_STEP_SUMMARY"
+          fi

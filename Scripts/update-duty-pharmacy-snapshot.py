@@ -83,8 +83,8 @@ def normalize(items: list[dict[str, Any]], expected_service_day: str, fetched_at
             continue
 
         # The municipal API exposes latitude in LokasyonX and longitude in LokasyonY.
-        latitude = parse_coordinate(item.get("LokasyonX"), -90, 90)
-        longitude = parse_coordinate(item.get("LokasyonY"), -180, 180)
+        latitude = parse_coordinate(item.get("LokasyonX"), 37, 40)
+        longitude = parse_coordinate(item.get("LokasyonY"), 25, 30)
         coordinate = None
         if latitude is not None and longitude is not None:
             coordinate = {"latitude": latitude, "longitude": longitude}
@@ -168,15 +168,34 @@ def fetch_items(input_path: Path | None) -> list[dict[str, Any]]:
     return [item for item in value if isinstance(item, dict)]
 
 
+def is_current(snapshot: dict[str, Any] | None, expected_day: str) -> bool:
+    if not snapshot:
+        return False
+    start = datetime.combine(datetime.fromisoformat(expected_day).date(), time(9), ISTANBUL)
+    end = start + timedelta(days=1)
+    try:
+        fetched = datetime.fromisoformat(snapshot["fetchedAt"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    rows = snapshot.get("pharmacies")
+    return (
+        snapshot.get("schemaVersion") == 1
+        and snapshot.get("validationStatus") == "validated"
+        and snapshot.get("coverage") == {"country": "Türkiye", "city": "İzmir"}
+        and snapshot.get("serviceDate") == expected_day
+        and snapshot.get("validFrom") == start.isoformat(timespec="seconds")
+        and snapshot.get("validUntil") == end.isoformat(timespec="seconds")
+        and fetched.tzinfo is not None and start <= fetched < end
+        and isinstance(rows, list) and bool(rows)
+        and all(isinstance(row, dict) and row.get("city") == "İzmir"
+                and row.get("id") and row.get("name") and row.get("address") for row in rows)
+    )
+
+
 def publish(output: Path, archive_dir: Path, now: datetime, input_path: Path | None = None) -> bool:
     expected_day = service_day(now)
     existing = load_existing(output)
-    if (existing and existing.get("serviceDate") == expected_day
-            and existing.get("validationStatus") == "validated"
-            and existing.get("pharmacies")
-            and existing.get("validUntil") == (
-                datetime.combine(datetime.fromisoformat(expected_day).date(), time(9), ISTANBUL)
-                + timedelta(days=1)).isoformat(timespec="seconds")):
+    if is_current(existing, expected_day):
         print(f"{expected_day} snapshot zaten doğrulanmış; kaynak çağrısı yapılmadı.")
         return False
 
