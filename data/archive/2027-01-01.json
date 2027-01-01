@@ -1,0 +1,925 @@
+{
+  "coverage": {
+    "city": "İzmir",
+    "country": "Türkiye"
+  },
+  "fetchedAt": "2027-01-01T16:55:00+03:00",
+  "id": "izmir-open-data:2027-01-01",
+  "pharmacies": [
+    {
+      "address": "MİMAR SİNAN MAH. ALİ ÇETİNKAYA BULVARI NO:68/D",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.432954,
+        "longitude": 27.149229
+      },
+      "district": "ALSANCAK",
+      "id": "izmir-open-data:generated:869c4129607f13cdb191",
+      "name": "SELİM ECZANESİ",
+      "phone": "02324220274"
+    },
+    {
+      "address": "1396 SOKAK NO:3/C KAHRAMANLAR KONAK",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.427716,
+        "longitude": 27.149932
+      },
+      "district": "ALSANCAK-BASMANE",
+      "id": "izmir-open-data:generated:d4332e1bcb30144a10be",
+      "name": "ATAGÜN ECZANESİ",
+      "phone": "02324839436"
+    },
+    {
+      "address": "BİRLİK MAH. KEMALPAŞA CAD. NO:251/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.425792,
+        "longitude": 27.201873
+      },
+      "district": "ALTINDAĞ",
+      "dutyNote": "24:00DEN SONRA- ÇAMDİBİ",
+      "id": "izmir-open-data:generated:2e4ba719b55d9ee4523b",
+      "name": "BAŞARAN ECZANESİ",
+      "phone": "02324674687"
+    },
+    {
+      "address": "YENİ MAHALLESİ CENGİZ TOPEL CAD. NO:33/F",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.78893,
+        "longitude": 26.974748
+      },
+      "district": "ALİAĞA",
+      "id": "izmir-open-data:generated:5752e862c0204bf45a77",
+      "name": "AKTAŞ ECZANESİ",
+      "phone": "02323191878"
+    },
+    {
+      "address": "İNÖNÜ MAH. TURGUT REİS CAD. NO:61/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.483805,
+        "longitude": 27.209671
+      },
+      "district": "ATATÜRK",
+      "id": "izmir-open-data:generated:db064267bd53bd71d436",
+      "name": "BELGİN ÖZTÜRK ECZANESİ",
+      "phone": "02323393920"
+    },
+    {
+      "address": "OSMANGAZİ MAH. YAVUZ CAD. NO:350/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.466497,
+        "longitude": 27.18605
+      },
+      "district": "ATATÜRK OSMANGAZİ",
+      "id": "izmir-open-data:generated:b96c44f8798436fa710e",
+      "name": "İLKNUR COŞKUN ECZANESİ",
+      "phone": "02323470303"
+    },
+    {
+      "address": "AYRANCILAR MAH. KOCATEPE CAD. NO:10/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.240899,
+        "longitude": 27.276189
+      },
+      "district": "AYRANCILAR",
+      "id": "izmir-open-data:generated:91448348191f4d0eee58",
+      "name": "TÜRKER ECZANESİ",
+      "phone": "02328548331"
+    },
+    {
+      "address": "ATA CADDESİ GİRİŞİ NO:5",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.394637,
+        "longitude": 27.058046
+      },
+      "district": "BALÇOVA",
+      "id": "izmir-open-data:generated:eaab5e0382653e5dbe0e",
+      "name": "BURCU ECZANESİ",
+      "phone": "02322790779"
+    },
+    {
+      "address": "KORUTÜRK MAH. TAYFUN SOK. NO:1/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.392666,
+        "longitude": 27.043803
+      },
+      "district": "BALÇOVA 2",
+      "id": "izmir-open-data:generated:b1db442b0a5ff3b1f938",
+      "name": "KORUTÜRK ECZANESİ",
+      "phone": "02329698383"
+    },
+    {
+      "address": "BASIN SİTESİ MAH. GAZETECİ HASAN TAHSİN CAD. NO:170/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.39859,
+        "longitude": 27.103524
+      },
+      "district": "BASIN SİTESİ",
+      "id": "izmir-open-data:generated:f352f0cc4506ee9ad76c",
+      "name": "SEMA ECZANESİ",
+      "phone": "02322430318"
+    },
+    {
+      "address": "SADIKPASA MAH. ATATÜRK CAD. 104/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.21452,
+        "longitude": 27.648052
+      },
+      "district": "BAYINDIR",
+      "id": "izmir-open-data:generated:a5fc4385d72a33b316ce",
+      "name": "BÜYÜK BAYINDIR ECZANESİ",
+      "phone": "02325817516"
+    },
+    {
+      "address": "ADALET MAH. HAYDAR ALİYEV CAD.NO:18/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.454424,
+        "longitude": 27.176199
+      },
+      "district": "BAYRAKLI",
+      "id": "izmir-open-data:generated:9d7587d606ce71d90d8b",
+      "name": "UFUK ECZANESİ",
+      "phone": "02325020488"
+    },
+    {
+      "address": "ERTUĞRUL MAH. MUSTAFA YAZICI CAD. NO:9/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 39.115881,
+        "longitude": 27.176833
+      },
+      "district": "BERGAMA",
+      "id": "izmir-open-data:generated:4d567a17d0704b1e2ef8",
+      "name": "DUYGU ECZANESİ",
+      "phone": "02326313200"
+    },
+    {
+      "address": "ATATÜRK MAH. YUSUF DOĞAN CAD. NO:21",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.085121,
+        "longitude": 28.20933
+      },
+      "district": "BEYDAĞ",
+      "dutyNote": "01:00DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+      "id": "izmir-open-data:generated:7ac32f00d7f703cdae60",
+      "name": "İNCİR ECZANESİ",
+      "phone": "02325929810"
+    },
+    {
+      "address": "ERGENE MH. 456 SK. NO:11/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.468414,
+        "longitude": 27.219048
+      },
+      "district": "BORNOVA 1",
+      "id": "izmir-open-data:generated:bb88207ba565f9010fc9",
+      "name": "NAZİF ECZANESİ",
+      "phone": "02323740951"
+    },
+    {
+      "address": "KAZIMDIRIK MAH. ÜNIVERSITE CAD. NO:32/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.457514,
+        "longitude": 27.208565
+      },
+      "district": "BORNOVA 2",
+      "id": "izmir-open-data:generated:482ed5e01ebaccb7630b",
+      "name": "BORNOVA EGE ECZANESİ",
+      "phone": "02323435516"
+    },
+    {
+      "address": "MANAVKUYU MAH. YÜZBAŞI İBRAHİM HAKKI CAD. NO:46/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.465553,
+        "longitude": 27.191663
+      },
+      "district": "BORNOVA 3",
+      "id": "izmir-open-data:generated:f0a488b26a2d00b361e2",
+      "name": "SAYGILI ECZANESİ",
+      "phone": "02326835843"
+    },
+    {
+      "address": "MEVLANA MAH. 1754/1 SOK. NO:4/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.447901,
+        "longitude": 27.229714
+      },
+      "district": "BORNOVA 4",
+      "id": "izmir-open-data:generated:b2cefcc487dd4c8aadc8",
+      "name": "BİLGİLİ ECZANESİ",
+      "phone": "02323739585"
+    },
+    {
+      "address": "BAHAR MAH. ESKIIZMIR CAD. 531 SK. NO:172/A BOZYAKA",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.39294,
+        "longitude": 27.126162
+      },
+      "district": "BOZYAKA",
+      "id": "izmir-open-data:generated:e929c85a6e501384b450",
+      "name": "UNCUOGLU ECZANESİ",
+      "phone": "02322282787"
+    },
+    {
+      "address": "MENDERES MH.SEYFİ DEMİRSOY CD.NO:19/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.392417,
+        "longitude": 27.166258
+      },
+      "district": "BUCA 1",
+      "id": "izmir-open-data:generated:ae0cf677d70095d4f706",
+      "name": "SERHAN ECZANESİ",
+      "phone": "02324480238"
+    },
+    {
+      "address": "BUCA KOOP MAH. 1413 SOK. NO:10/A-A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.368022,
+        "longitude": 27.181665
+      },
+      "district": "BUCA 2",
+      "id": "izmir-open-data:generated:fe95bcf4c3d540b1fec8",
+      "name": "BARAN ECZANESİ",
+      "phone": "02325647384"
+    },
+    {
+      "address": "ISMET PASA MAH S.SAMI AKBULUT CAD. NO:46/A DIKILI/IZMIR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 39.070989,
+        "longitude": 26.888162
+      },
+      "district": "DİKİLİ",
+      "id": "izmir-open-data:generated:48623746a0fa5f4f67fe",
+      "name": "BIRSEN ECZANESİ",
+      "phone": "02326713510"
+    },
+    {
+      "address": "YENİBAĞARASI MAH. YENİFOÇA CAD. NO:44/D",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.662362,
+        "longitude": 26.843432
+      },
+      "district": "ESKİ FOÇA",
+      "id": "izmir-open-data:generated:5b1a9948408200ec5356",
+      "name": "YENİBAĞARASI ECZANESİ",
+      "phone": "02320133674"
+    },
+    {
+      "address": "ALİ FUAT CEBESOY MAH. ESKİİZMİR NO:528/1A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.376924,
+        "longitude": 27.10785
+      },
+      "district": "ESKİİZMİR-CENNETÇEŞME",
+      "dutyNote": "24:00'DEN SONRA- BOZYAKA",
+      "id": "izmir-open-data:generated:18f1e63a6cab33698481",
+      "name": "DERYA ECZANESİ",
+      "phone": "02322710606"
+    },
+    {
+      "address": "YAYLACIK MH. GAZİOSMANPAŞA CD.NO:128/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.395972,
+        "longitude": 27.175862
+      },
+      "district": "EVKA 1",
+      "dutyNote": "24:00DEN SONRA- BUCA 1",
+      "id": "izmir-open-data:generated:999c457bcd6a3401fc85",
+      "name": "YENİ HANDAN ECZANESİ",
+      "phone": "02324400205"
+    },
+    {
+      "address": "GÜNEŞLİ MH. 526 SK. NO:18/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.401086,
+        "longitude": 27.128101
+      },
+      "district": "EŞREFPAŞA",
+      "id": "izmir-open-data:generated:b163badd61412df1c25f",
+      "name": "AYDA ECZANESİ",
+      "phone": "02324640404"
+    },
+    {
+      "address": "ATIF BEY MH. ETİLER CD. NO:29/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.321637,
+        "longitude": 27.136382
+      },
+      "district": "GAZİEMİR",
+      "id": "izmir-open-data:generated:ab6f07ceebc29fa02822",
+      "name": "YAŞDAL ECZANESİ",
+      "phone": "02322513505"
+    },
+    {
+      "address": "İNÖNÜ MAH. 682/13 SOK. NO:1/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.360626,
+        "longitude": 27.144794
+      },
+      "district": "GEDİZ",
+      "dutyNote": "01:00'DEN SONRA- ŞİRİNYER",
+      "id": "izmir-open-data:generated:a4f028c15efebc67739e",
+      "name": "FARUK ECZANESİ",
+      "phone": "02322756868"
+    },
+    {
+      "address": "GAZIPASA CAD.137/A ZEYBEK MAH.NO:137/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.414952,
+        "longitude": 27.173701
+      },
+      "district": "GÜLTEPE",
+      "dutyNote": "24:00DEN SONRA- YENİŞEHİR",
+      "id": "izmir-open-data:generated:eee2eed66aaff99c2402",
+      "name": "GÜLTEPE RENKLI ECZANESİ",
+      "phone": "02324575774"
+    },
+    {
+      "address": "YAMANLAR MH. 7301 SK. NO:64",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.479602,
+        "longitude": 27.130067
+      },
+      "district": "GÜMÜŞPALA",
+      "dutyNote": "24:00DEN SONRA - KARŞIYAKA 4",
+      "id": "izmir-open-data:generated:48373fadbcb448d76e82",
+      "name": "KIZIL ECZANESİ",
+      "phone": "02323670001"
+    },
+    {
+      "address": "YALI MAH.MITHATPASA CAD.NO:433/A GÜZELBAHÇE/IZMIR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.377402,
+        "longitude": 26.88846
+      },
+      "district": "GÜZELBAHÇE",
+      "id": "izmir-open-data:generated:ebf590e9e223611a4726",
+      "name": "AYŞE ÇIĞDEM ECZANESİ",
+      "phone": "02322346256"
+    },
+    {
+      "address": "INÖNÜ CAD. NO:697/1-A POLIGON",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.393072,
+        "longitude": 27.084877
+      },
+      "district": "HATAY",
+      "id": "izmir-open-data:generated:dc5d8ac6274cbc93c056",
+      "name": "BALIN ECZANESİ",
+      "phone": "02322483435"
+    },
+    {
+      "address": "YUNUSEMRE MAH. ŞEHİT PİLOT VOLKAN KOÇYİĞİT BULVARI NO: 21 /A KARABAĞLAR İZMİR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.376907,
+        "longitude": 27.133605
+      },
+      "district": "KARABAĞLAR",
+      "id": "izmir-open-data:generated:1c9c72de81f5170601c5",
+      "name": "AYÇA ECZANESİ",
+      "phone": "02322534253"
+    },
+    {
+      "address": "İSKELE MH. KEPEZ CD. NO:19/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.634972,
+        "longitude": 26.522727
+      },
+      "district": "KARABURUN",
+      "dutyNote": "19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+      "id": "izmir-open-data:generated:844e9b33b18c9f5e3db1",
+      "name": "SAADET ECZANESİ",
+      "phone": "02327313397"
+    },
+    {
+      "address": "AKSOY MAH. FAZIL BEY CAD. NO:87",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.454912,
+        "longitude": 27.109034
+      },
+      "district": "KARŞIYAKA 1",
+      "id": "izmir-open-data:generated:342efae55c1cc1a5bca9",
+      "name": "AKSOY ECZANESİ",
+      "phone": "02323810260"
+    },
+    {
+      "address": "BAHÇELİEVLER MAH. GİRNE BULVARI NO:188/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.466767,
+        "longitude": 27.109755
+      },
+      "district": "KARŞIYAKA 2",
+      "id": "izmir-open-data:generated:e8b07abb2966ed2f30f8",
+      "name": "KARŞIYAKA ECZANESİ",
+      "phone": "02323230308"
+    },
+    {
+      "address": "BOSTANLI MAH. 1820/1 SOK. NO:2/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.459268,
+        "longitude": 27.098342
+      },
+      "district": "KARŞIYAKA 3",
+      "id": "izmir-open-data:generated:0700117894205eadaa5f",
+      "name": "DENİZ BOSTANLI ECZANESİ",
+      "phone": "02324162735"
+    },
+    {
+      "address": "ÖRNEKKÖY MH. NAZIM HİKMET BULVARI NO:12",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.48269,
+        "longitude": 27.112661
+      },
+      "district": "KARŞIYAKA 4",
+      "id": "izmir-open-data:generated:14da38b6060931759223",
+      "name": "SAKLIBAHÇE ECZANESİ",
+      "phone": "02325040212"
+    },
+    {
+      "address": "SEKİZ EYLÜL MAH. 19 MAYIS CAD. NO:25/2A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.436378,
+        "longitude": 27.409167
+      },
+      "district": "KEMALPAŞA",
+      "id": "izmir-open-data:generated:eb9d047e2fc3c59a8635",
+      "name": "YENİ HASTANE YAZARLAR ECZANESİ",
+      "phone": "02328789199"
+    },
+    {
+      "address": "FATIH MAH. M.AKIF ERSOY CAD. NO:29/A KINIK-IZMIR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 39.091322,
+        "longitude": 27.349776
+      },
+      "district": "KINIK",
+      "id": "izmir-open-data:generated:bcdf09ab9e67dee679dd",
+      "name": "YAZGAN ECZANESİ",
+      "phone": "02326880607"
+    },
+    {
+      "address": "u0130STu0130KLAL MAH. SABu0130T ARLI CAD. NO:69",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.231617,
+        "longitude": 28.207707
+      },
+      "district": "KİRAZ",
+      "id": "izmir-open-data:generated:eebe6de03e88f211a544",
+      "name": "YAŞAM ECZANESİ",
+      "phone": "02325724430"
+    },
+    {
+      "address": "KEMALPAŞA MAH. ATATÜRK CAD. NO:94/3-A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.257199,
+        "longitude": 27.130994
+      },
+      "district": "MENDERES",
+      "id": "izmir-open-data:generated:f01f4d6e55394177f640",
+      "name": "CEM ECZANESİ",
+      "phone": "02327822200"
+    },
+    {
+      "address": "ESAT PAŞA MH. ÇANAKKALE ASFALTI NO:169",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.591236,
+        "longitude": 27.074252
+      },
+      "district": "MENEMEN",
+      "id": "izmir-open-data:generated:6326427c0a5f157bc77a",
+      "name": "TİMAÇ ECZANESİ",
+      "phone": "02328312291"
+    },
+    {
+      "address": "ULUS MAH. 7503 SOK. NO:11/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.576752,
+        "longitude": 27.066492
+      },
+      "district": "MENEMEN 2",
+      "dutyNote": "24:00A KADAR",
+      "id": "izmir-open-data:generated:fa9b8d3dc1f8f1aba1a4",
+      "name": "AKMAN ECZANESİ",
+      "phone": "02321708918"
+    },
+    {
+      "address": "FATIH CD.NO.2/B MORDOGAN",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.518282,
+        "longitude": 26.625497
+      },
+      "district": "MORDOĞAN",
+      "dutyNote": "19:00 DAN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+      "id": "izmir-open-data:generated:fc575b7b3866c1ab7163",
+      "name": "BARAN ECZANESİ",
+      "phone": "02323476742"
+    },
+    {
+      "address": "GÖZTEPE MAH. MİTHATPAŞA CAD. NO:897/D",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.39784,
+        "longitude": 27.088229
+      },
+      "district": "MİTHATPAŞA",
+      "id": "izmir-open-data:generated:1beff8a8dfd9e1c8f51f",
+      "name": "MİTHATPAŞA ECZANESİ",
+      "phone": "02322483332"
+    },
+    {
+      "address": "ILICA MAH. MİTHATPAŞA CAD. NO:28/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.393347,
+        "longitude": 27.02095
+      },
+      "district": "NARLIDERE",
+      "id": "izmir-open-data:generated:a88c3e101220830f76e4",
+      "name": "ARI ECZANESİ",
+      "phone": "02322397777"
+    },
+    {
+      "address": "GÜRPINAR MAH. 7058 SOK. NO:14A PINARBAŞI",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.429856,
+        "longitude": 27.273705
+      },
+      "district": "PINARBAŞI",
+      "dutyNote": "24:00DEN SONRA- ÇAMDİBİ",
+      "id": "izmir-open-data:generated:21a13a557cb48aad3697",
+      "name": "KARADENİZ ECZANESİ",
+      "phone": "02324786606"
+    },
+    {
+      "address": "ATATÜRK MH. 1045/1 SK. NO:5/1A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.29411,
+        "longitude": 27.174643
+      },
+      "district": "SARNIÇ",
+      "dutyNote": "24:00DEN SONRA- GAZİEMİR",
+      "id": "izmir-open-data:generated:3ca0b8e79970ccdceaea",
+      "name": "ÖZGÜR ECZANESİ",
+      "phone": "02322811839"
+    },
+    {
+      "address": "HIDIRLIK MAH. İNÖNÜ CAD. NO:3/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.193817,
+        "longitude": 26.838472
+      },
+      "district": "SEFERİHİSAR",
+      "id": "izmir-open-data:generated:22017697a9e58b36680c",
+      "name": "MANDARİN ECZANESİ",
+      "phone": "02320256149"
+    },
+    {
+      "address": "SIĞACIK MAH. AKKUM CAD. NO:9/E",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.192572,
+        "longitude": 26.785809
+      },
+      "district": "SEFERİHİSAR-SIĞACIK BÖLGESİ",
+      "id": "izmir-open-data:generated:eef884c40fc618a304f0",
+      "name": "SIĞACIK ATA ECZANESİ",
+      "phone": "02327433500"
+    },
+    {
+      "address": "ATATÜRK MAH. ESREF ARNA CAD. NO:24/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 37.943945,
+        "longitude": 27.370194
+      },
+      "district": "SELÇUK",
+      "id": "izmir-open-data:generated:2a3d9333b15d54d56cae",
+      "name": "NAZAR ECZANESİ",
+      "phone": "02328921898"
+    },
+    {
+      "address": "MURAT BEY MH. 3606 SK. NO:5 TORBALI",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.150152,
+        "longitude": 27.35316
+      },
+      "district": "TORBALI",
+      "id": "izmir-open-data:generated:2f46ed53d7174ebe21e6",
+      "name": "BAŞAK ECZANESİ",
+      "phone": "02328563635"
+    },
+    {
+      "address": "TORBALI MAH. METROPOLİS CAD. NO:35/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.17286,
+        "longitude": 27.349242
+      },
+      "district": "TORBALI",
+      "id": "izmir-open-data:generated:55c95e76995684b4f14a",
+      "name": "SEMİH ECZANESİ",
+      "phone": "02322020064"
+    },
+    {
+      "address": "CUMHURİYET MAH. AYDINOĞLU CAD. NO:22/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.086855,
+        "longitude": 27.732722
+      },
+      "district": "TİRE",
+      "id": "izmir-open-data:generated:e16184f1f471104d032d",
+      "name": "NİSAN ECZANESİ",
+      "phone": "02325122525"
+    },
+    {
+      "address": "HACI İSA MAH. NECATİ CUMALI CAD. NO:18/C",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.324094,
+        "longitude": 26.765388
+      },
+      "district": "URLA 1",
+      "id": "izmir-open-data:generated:1c8c135530e837a7fd2c",
+      "name": "URLA ECZANESİ",
+      "phone": "02327546494"
+    },
+    {
+      "address": "GÜVENDİK MAH. MEHMET ALİ AYGÜVEN CAD. NO:109/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.393153,
+        "longitude": 26.747284
+      },
+      "district": "URLA 2",
+      "id": "izmir-open-data:generated:db831dc44ab4d0fef8d7",
+      "name": "ESRA ECZANESİ",
+      "phone": "02325443936"
+    },
+    {
+      "address": "HİLAL SOK NO 2/A YENİFOÇA",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.746184,
+        "longitude": 26.830172
+      },
+      "district": "YENİ FOÇA",
+      "dutyNote": "24:00 DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+      "id": "izmir-open-data:generated:45f3eade33efe0bd14ef",
+      "name": "YENİCE ECZANESİ",
+      "phone": "02328147146"
+    },
+    {
+      "address": "SAYFIYE MAH. N.KEMAL CAD. NO:79/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.888971,
+        "longitude": 27.065727
+      },
+      "district": "YENİ ŞAKRAN",
+      "dutyNote": "21:00 DEN SONRA- İCAP NÖBETİ TUTULMAKTADIR.",
+      "id": "izmir-open-data:generated:59c71e29eb26569a9091",
+      "name": "YENİ ŞAKRAN ECZANESİ",
+      "phone": "02326288828"
+    },
+    {
+      "address": "YENIDOGAN MAH. 1195 SOKAK NO:82 KONAK",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.419112,
+        "longitude": 27.156714
+      },
+      "district": "YENİŞEHİR",
+      "id": "izmir-open-data:generated:c0da240d7f580d412153",
+      "name": "KÜÇÜK OZAN ECZANESİ",
+      "phone": "02324335249"
+    },
+    {
+      "address": "REİS MAH. ORDU CAD. NO:50/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.395951,
+        "longitude": 27.115324
+      },
+      "district": "YEŞİLYURT",
+      "dutyNote": "24:00DEN SONRA- BASIN SİTESİ",
+      "id": "izmir-open-data:generated:661f5d3e9051c9198205",
+      "name": "BURCU YAKAN ECZANESİ",
+      "phone": "02322503763"
+    },
+    {
+      "address": "M.FEVZI ÇAKMAK MAH. N. KEMAL BULV. NO:27/13",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.368106,
+        "longitude": 26.837361
+      },
+      "district": "ZEYTİNALANI",
+      "id": "izmir-open-data:generated:b2f6fc274fa06fedd057",
+      "name": "URLA BASAR ECZANESİ",
+      "phone": "02327663516"
+    },
+    {
+      "address": "GAZİ OSMANPAŞA MH. 5401/2 SK. NO:13/A ÇAMDİBİ",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.434814,
+        "longitude": 27.18109
+      },
+      "district": "ÇAMDİBİ",
+      "id": "izmir-open-data:generated:d7dad7e8fdd3b08e2c12",
+      "name": "SAMANYOLU ECZANESİ",
+      "phone": "02324624971"
+    },
+    {
+      "address": "ISLAM MAH. HÜRRIYET MEYDANI NO:22/2 ÇANDARLI-IZMIR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.935683,
+        "longitude": 26.934613
+      },
+      "district": "ÇANDARLI",
+      "id": "izmir-open-data:generated:794b0cd3ee1095558d5e",
+      "name": "ORAN ECZANESİ",
+      "phone": "02326731088"
+    },
+    {
+      "address": "ALAÇATI MAH. 11003 SOK. NO:4/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.283391,
+        "longitude": 26.37522
+      },
+      "district": "ÇEŞME",
+      "id": "izmir-open-data:generated:79a83c29077f88af69f5",
+      "name": "ALAÇATI ECZANESİ",
+      "phone": "02327167778"
+    },
+    {
+      "address": "İSMET İNÖNÜ MAH. 2001 SOK. NO:84/B",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.325753,
+        "longitude": 26.307831
+      },
+      "district": "ÇEŞME",
+      "id": "izmir-open-data:generated:f460aa63f744e5adcea4",
+      "name": "ATASOY ECZANESİ",
+      "phone": "02327121258"
+    },
+    {
+      "address": "ISTASYON ALTI MAH. 8258/2 SOKAK NO:2/C ÇIGLI-IZMIR",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.486607,
+        "longitude": 27.062953
+      },
+      "district": "ÇİĞLİ",
+      "id": "izmir-open-data:generated:0b9ee23485ef1693c98c",
+      "name": "ATIL ECZANESİ",
+      "phone": "02323942030"
+    },
+    {
+      "address": "BALATÇIK MAH. 8788 SOK. NO:15/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.51095,
+        "longitude": 27.041611
+      },
+      "district": "ÇİĞLİ",
+      "id": "izmir-open-data:generated:8cd986b80f8753ce144f",
+      "name": "ELİF ECZANESİ",
+      "phone": "02327818707"
+    },
+    {
+      "address": "YENİMAHALLE MAH. 8764/3 SOK. NO:4/1A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.49763,
+        "longitude": 27.04896
+      },
+      "district": "ÇİĞLİ",
+      "id": "izmir-open-data:generated:4bdad9a6405a61122e11",
+      "name": "ÇİĞLİ DEVA ECZANESİ",
+      "phone": "02327805992"
+    },
+    {
+      "address": "CUMHURİYET MH ATATÜRK CAD. NO:26/1",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.227855,
+        "longitude": 27.979981
+      },
+      "district": "ÖDEMİŞ",
+      "id": "izmir-open-data:generated:ddb59f1f16bc0d58a37d",
+      "name": "GÖNÜL ECZANESİ",
+      "phone": "02325446685"
+    },
+    {
+      "address": "ZAFER MH. ORTAÇ SK. NO:17/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.231865,
+        "longitude": 27.987997
+      },
+      "district": "ÖDEMİŞ",
+      "id": "izmir-open-data:generated:deff913c2445cdf810c0",
+      "name": "TUTKUN ECZANESİ",
+      "phone": "02325442222"
+    },
+    {
+      "address": "MERSİNALANI MAH. CUMHURİYET CAD. NO:49/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.079549,
+        "longitude": 26.957288
+      },
+      "district": "ÜRKMEZ",
+      "id": "izmir-open-data:generated:0b5853bae0720fe670c4",
+      "name": "ÇAĞLA ECZANESİ",
+      "phone": "02327422000"
+    },
+    {
+      "address": "PİRİ REİS MH. 269 Sk. NO:91/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.403361,
+        "longitude": 27.113383
+      },
+      "district": "ÜÇYOL",
+      "id": "izmir-open-data:generated:11d6db492959d0cdf4e2",
+      "name": "YENİ GENÇ CEBE ECZANESİ",
+      "phone": "02322610225"
+    },
+    {
+      "address": "HÜRRİYET MAH. MENDERES CAD. NO:307/A",
+      "city": "İzmir",
+      "coordinate": {
+        "latitude": 38.395916,
+        "longitude": 27.148411
+      },
+      "district": "ŞİRİNYER",
+      "id": "izmir-open-data:generated:3284d85c86ffee4bba12",
+      "name": "ETİ ECZANESİ",
+      "phone": "02324870707"
+    }
+  ],
+  "schemaVersion": 1,
+  "serviceDate": "2027-01-01",
+  "source": {
+    "id": "izmir-open-data",
+    "licenseName": "İzmir Açık Veri Lisansı (CC BY 4.0)",
+    "licenseURL": "https://acikveri.bizizmir.com/tr/license",
+    "name": "İzmir Büyükşehir Belediyesi Açık Veri",
+    "url": "https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi"
+  },
+  "validFrom": "2027-01-01T09:00:00+03:00",
+  "validUntil": "2027-01-02T09:00:00+03:00",
+  "validationStatus": "validated"
+}
